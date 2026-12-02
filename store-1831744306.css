@@ -37,3 +37,10 @@ custom-salla-product-card.primo-card .primo-card__add {
   box-sizing: border-box;
   border-radius: 8px;
 }
+
+
+
+
+aside#primo-nd a.primo-nd__item {
+    font-size: 17px !important;
+}
