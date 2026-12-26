@@ -1,0 +1,73 @@
+#app > div.app-inner.flex.flex-col.min-h-full.overflow-x-hidden > section.s-block.s-block--bundle-top-searched-products,
+ .store-footer{
+	margin-top: unset !important;
+}
+
+.s-modal-container{
+	z-index: 9999999999999 !important;
+}
+@media (max-width: 767px) {
+  .concept-categories .concept-categories-category {
+    min-width: 130px !important;
+    max-width: 130px !important;
+  }
+
+  .concept-categories .concept-categories-category a > div:first-child {
+    width: 120px !important;
+    height: auto !important;
+  }
+
+  .concept-categories .concept-categories-category h4 {
+    font-size: 14px !important;
+    text-align: center;
+  }
+}
+
+
+
+.product-single .product-form salla-product-options.s-product-options-wrapper,
+.product-single .product-form salla-product-options > salla-conditional-fields,
+.product-single .product-form .s-product-options-option-container,
+.product-single .product-form .s-product-options-option {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.content.content--single-page{
+	background-color: transparent !important;
+}
+
+
+
+
+.s-product-options-wrapper {
+  background-color: transparent !important;
+}
+
+body .s-product-options-grid-mode-span {
+  background-color: transparent !important;
+  border-color: var(--color-primary) !important;
+  color: var(--color-primary) !important;
+}
+
+.s-product-options-grid-mode input:checked + div {
+  background-color: var(--color-primary) !important;
+  color: #f2f1ec !important;
+}
+
+
+
+.concept-main-content.main-content form > section.bg-white{
+	background-color: transparent!important;
+}
+
+
+
+.product-single .main-content {
+	background-color: var(--color-theme) !important;
+}
+
+.product-single .main-content salla-installment tamara-widget {
+  display: block;
+  mix-blend-mode: multiply;
+}
