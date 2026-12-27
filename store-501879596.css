@@ -1,3 +1,9 @@
+
+.concept-wrapper-taps salla-tab-header[name="tab_one"],
+.concept-wrapper-taps salla-tab-content[name="tab_one"] {
+  display: none !important;
+}
+
 .store-header salla-user-menu,
 .store-header salla-user-menu :is(.s-user-menu-wrapper, .s-user-menu-trigger-slot,
   .s-user-menu-trigger, .s-user-menu-avatar-wrap, .s-user-menu-trigger-avatar) {
