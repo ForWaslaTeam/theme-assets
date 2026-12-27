@@ -1,3 +1,112 @@
+.store-header salla-user-menu,
+.store-header salla-user-menu :is(.s-user-menu-wrapper, .s-user-menu-trigger-slot,
+  .s-user-menu-trigger, .s-user-menu-avatar-wrap, .s-user-menu-trigger-avatar) {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+
+body.cart :is(.cart-item, #free-shipping, #cart-gifting) {
+   background-color: var(--color-theme) !important;
+  color: var(--color-text-theme) !important;
+  border: 1px solid color-mix(in srgb, var(--nd-store-text, #000) 12%, transparent) !important;
+}
+
+body.cart .cart-item :is(section, .s-product-options-wrapper, .s-product-options-option-container,
+  .s-quantity-input-container, .s-quantity-input-input, .s-quantity-input-button,
+  .btn-tab, textarea) {
+    background-color: var(--color-theme) !important;
+}
+
+body.cart .cart-item input:not(:checked) + .s-product-options-grid-mode-span {
+     background-color: var(--color-theme) !important;
+    color: var(--color-text-theme) !important;
+}
+
+body.cart .cart-item :is(h1 a, .text-gray-500, .text-primary, .item-total, .form-label,
+  .s-product-options-option-label b, .s-product-options-option-label small,
+  .s-quantity-input-input, .s-quantity-input-button, .btn-tab, textarea) {
+   color: var(--color-text-theme) !important;
+}
+
+body.cart .s-cart-summary-card,
+body.cart .s-cart-summary-card :is(.s-cart-summary-card-sheet-wrap, .s-cart-summary-card-sheet,
+  .s-cart-summary-card-bar, .s-cart-summary-card-action) {
+      background-color: var(--color-theme) !important;
+}
+
+body.cart .s-cart-summary-card :is(h3, b, i, span):not(.s-button-text, .s-button-text *) {
+      color: var(--color-text-theme) !important;
+}
+
+
+html body.cart salla-cart-summary-card.s-cart-summary-card,
+html body.cart salla-cart-summary-card.s-cart-summary-card *:not(salla-button, salla-button *),
+html body.cart salla-cart-summary-card.s-cart-summary-card *:not(salla-button, salla-button *)::before,
+html body.cart salla-cart-summary-card.s-cart-summary-card *:not(salla-button, salla-button *)::after {
+      background-color: var(--color-theme) !important;
+  box-shadow: none !important;
+}
+
+html body.cart salla-cart-summary-card.s-cart-summary-card {
+  display: block;
+  padding: 20px !important;
+  border: 1px solid color-mix(in srgb, #301210 15%, transparent) !important;
+  border-radius: 6px;
+}
+
+@media (max-width: 767px) {
+  html body.cart salla-cart-summary-card.s-cart-summary-card :is(.s-cart-summary-card-sheet, .s-cart-summary-card-bar) {
+      background-color: var(--color-theme) !important;
+  }
+}
+
+@media only screen and (width <= 1024px) {
+    .mm-spn.mm-spn--light {
+        color: #fff !important;
+        background: var(--color-primary) !important;
+    }
+}
+
+
+body.cart .cart_product_recommendations .s-slider-nav-arrow {
+   background-color: var(--color-theme) !important;
+    color: var(--color-primary) !important;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 25%, transparent) !important;
+}
+
+body.cart .cart_product_recommendations .s-slider-nav-arrow :is(.s-slider-button-icon, svg, path) {
+  color: var(--color-primary) !important;
+  fill: var(--color-primary) !important;
+}
+
+body.cart .cart_product_recommendations .s-slider-nav-arrow:disabled {
+  opacity: .5 !important;
+}
+
+
+
+body .s-product-card-entry button.s-product-card-wishlist-btn {
+    background-color: var(--color-theme) !important;
+    color: var(--color-primary) !important;
+  border-color: transparent !important;
+}
+
+body .s-product-card-entry button.s-product-card-wishlist-btn i {
+    color: var(--color-primary) !important;
+}
+
+body .s-product-card-entry button.s-product-card-wishlist-btn:not(.not-added) {
+  background: var(--nd-wish-color) !important;
+}
+
+body .s-product-card-entry button.s-product-card-wishlist-btn:not(.not-added) i {
+    color: var(--color-primary, #301210) !important;
+}
+
+
+
+
 #app > div.app-inner.flex.flex-col.min-h-full.overflow-x-hidden > section.s-block.s-block--bundle-top-searched-products,
  .store-footer{
 	margin-top: unset !important;
