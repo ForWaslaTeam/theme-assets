@@ -1,4 +1,62 @@
 
+
+
+.concept-main-content .btn--wishlist .s-button-icon, .concept-main-content .s-social-share-btn .s-button-icon{
+  background-color: var(--color-primary) !important;
+}
+.product-single .sticky-product-bar__quantity .s-quantity-input-button svg,
+.product-single .sticky-product-bar__quantity .s-quantity-input-button svg path ,
+.concept-main-content .s-quantity-input-input
+{
+  fill: var(--color-primary) !important;
+  color: var(--color-primary) !important;
+}
+.concept-main-content .s-quantity-input-input,
+salla-quantity-input.border-gray-200,
+.concept-main-content .s-quantity-input-container
+{
+	border-color: var(--color-primary) !important;
+		  
+}
+
+.product-single .sticky-product-bar__quantity .s-quantity-input-button,
+.product-single .s-quantity-input-input
+{
+	  background-color: var(--color-theme) !important;
+
+}
+
+
+.concept-main-content .btn--wishlist .s-button-icon, .concept-main-content .s-social-share-btn .s-button-icon{
+	  color: var(--color-theme) !important;
+
+}
+
+
+.product-single .sticky-product-bar {
+  --alaye-btn-bg: var(--color-primary);
+  --alaye-btn-text: var(--color-theme);                    
+}
+
+.product-single .sticky-product-bar salla-add-product-button button.s-button-element,
+.product-single .sticky-product-bar salla-add-product-button button.s-fast-checkout-button {
+  background-color: var(--alaye-btn-bg) !important;
+  border-color: var(--alaye-btn-bg) !important;
+  color: var(--alaye-btn-text) !important;
+}
+
+.product-single .sticky-product-bar salla-add-product-button .s-button-text,
+.product-single .sticky-product-bar salla-add-product-button .s-add-product-button-mini-checkout-content,
+.product-single .sticky-product-bar salla-add-product-button .s-add-product-button-mini-checkout-content span {
+  color: var(--alaye-btn-text) !important;
+}
+
+.product-single .sticky-product-bar salla-add-product-button .s-fast-checkout-button svg,
+.product-single .sticky-product-bar salla-add-product-button .s-fast-checkout-button svg path {
+  fill: var(--alaye-btn-text) !important;
+}
+
+
 .concept-wrapper-taps salla-tab-header[name="tab_one"],
 .concept-wrapper-taps salla-tab-content[name="tab_one"] {
   display: none !important;
